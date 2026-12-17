@@ -31,3 +31,10 @@ Use the fulfillment case for a BI interview, the survey study for a research or 
 | Monthly indicator refresh | [Audit report](indicator-refresh.md), [Result CSV](indicator-results.csv), [Sheets script](SheetsSample.gs) | Python ETL, JSON, schema validation, audit trails, and Google Apps Script |
 
 [Download runnable source, fixtures, and tests for these samples](forecast-experiment-etl-source.zip).
+
+
+## Regional reporting samples
+
+- [Interactive regional heatmap](https://santosphilz.github.io/indicator-heatmap.html): compare rates across two rounds while separating missing reports from measured zeroes.
+- [Two-wave Excel monitoring workbook](Monitoring_Sample.xlsx): formula-driven summaries, comparison chart and a matched-cohort nonresponse audit with separate sample data.
+- [Workbook method and rebuild instructions](monitoring-workbook.md) · [Builder, tests, and dependencies](monitoring-workbook-source.zip).
