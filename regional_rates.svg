@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="305" viewBox="0 0 650 305" role="img" aria-labelledby="title desc">
+<title id="title">Synthetic survey: regional adoption</title><desc id="desc">Regional estimates with 95% intervals. The dashed line marks the overall weighted estimate.</desc>
+<rect width="650" height="305" fill="white"/>
+<g font-family="sans-serif" font-size="15" fill="#203545">
+<text x="50" y="27" font-size="19">Synthetic survey: regional adoption</text>
+<path d="M75 242 H575" stroke="#dedede"/><text x="29" y="247">0%</text>
+<path d="M75 194.5 H575" stroke="#dedede"/><text x="29" y="199.5">25%</text>
+<path d="M75 147 H575" stroke="#dedede"/><text x="29" y="152">50%</text>
+<path d="M75 99.5 H575" stroke="#dedede"/><text x="29" y="104.5">75%</text>
+<path d="M75 52 H575" stroke="#dedede"/><text x="29" y="57">100%</text>
+<path d="M75 183.553 H575" stroke="#555" stroke-dasharray="6,4"/>
+<path d="M190 196.896 V170.729" stroke="#136a77" stroke-width="3"/><circle cx="190" cy="183.812" r="5" fill="#136a77"/><text x="190" y="269" text-anchor="middle">Central</text>
+<path d="M340 200.392 V172.323" stroke="#136a77" stroke-width="3"/><circle cx="340" cy="186.357" r="5" fill="#136a77"/><text x="340" y="269" text-anchor="middle">North</text>
+<path d="M490 186.968 V160.232" stroke="#136a77" stroke-width="3"/><circle cx="490" cy="173.6" r="5" fill="#136a77"/><text x="490" y="269" text-anchor="middle">South</text>
+<text x="75" y="291">95% design-based intervals</text></g></svg>
