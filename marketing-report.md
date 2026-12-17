@@ -1,6 +1,6 @@
 # Marketing performance by click cohort
 
-**Fictional portfolio brief:** Compare paid channels and regions using a fixed seven-day click attribution window. All data are synthetic; no real client or campaign data. Spend and net revenue are generated in USD cents.
+**Sample portfolio brief:** Compare paid channels and regions using a fixed seven-day click attribution window. All data are synthetic; no real client or campaign data. Spend and net revenue are generated in USD cents.
 
 ## Channel/region results
 

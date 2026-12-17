@@ -1,6 +1,6 @@
 # Weekly service demand | Synthetic forecasting demo
 
-**Fictional client brief:** A service planner wants four-week-ahead demand estimates to support staffing. These are simulated counts, not real requests.
+**Sample client brief:** A service planner wants four-week-ahead demand estimates to support staffing. These are simulated counts, not real requests.
 
 **Validation choice:** Poisson trend + season, selected by MAE before assessing held-out weeks.
 **Holdout:** Selected-model MAE 11.10 requests/week versus 21.10 for seasonal naive, over 52 weeks.

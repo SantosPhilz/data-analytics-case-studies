@@ -1,6 +1,6 @@
 # Synthetic science-response evaluation
 
-Fictional portfolio demonstration. Responses and both rating streams are scripted. No model was queried and no human measurement is claimed.
+Sample portfolio demonstration. Responses and both rating streams are scripted. No model was queried and no human measurement is claimed.
 
 ## System summary
 

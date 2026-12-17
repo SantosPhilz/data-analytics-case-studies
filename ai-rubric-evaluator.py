@@ -52,7 +52,7 @@ def agreement(a,b,weighted=False):
     return sum(x==y for x,y in zip(a,b))/n, None if expected==0 else 1-observed/expected
 
 def render(rows):
-    out=["# Synthetic science-response evaluation","","Fictional portfolio demonstration. Responses and both rating streams are scripted. No model was queried and no human measurement is claimed.","",
+    out=["# Synthetic science-response evaluation","","Sample portfolio demonstration. Responses and both rating streams are scripted. No model was queried and no human measurement is claimed.","",
          "## System summary","","| System | Responses | Mean total /6 | Both raters pass | Both fail | Split |",
          "|---|---:|---:|---:|---:|---:|"]
     for s in sorted({r["system"] for r in rows}):

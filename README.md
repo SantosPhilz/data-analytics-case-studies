@@ -17,7 +17,7 @@ Use the fulfillment case for a BI interview, the survey study for a research or 
 | Project | Start here | Skills demonstrated |
 | --- | --- | --- |
 | Marketing campaign performance | [Attribution report](marketing-report.md), [Metrics CSV](marketing-metrics.csv), [SQLite queries](marketing-metrics.sql) | Python, SQL, cohort analysis, CAC, ROAS, and the difference between attributed and incremental sales |
-| Spatial monitoring | [Map](monitoring-map.svg), [Comparison CSV](monitoring-comparison.csv) | QGIS, spatial joins, maps, accessible data tables, and distinguishing unreported values from zero |
+| Spatial monitoring | [Open the interactive map](https://santosphilz.github.io/monitoring-explorer.html), [Static map](monitoring-map.svg), [Comparison CSV](monitoring-comparison.csv) | QGIS, spatial joins, maps, accessible data tables, and distinguishing unreported values from zero |
 | Excel fulfillment dashboard | [Excel workbook](fulfillment-workbook.xlsx), [Workbook builder](build-fulfillment-workbook.py) | Excel formulas, structured tables, trend chart, and reconciliation against source data |
 
 [Download the marketing and spatial source, fixtures, and tests](marketing-and-spatial-source.zip). The spatial folder includes the editable QGIS project and its relative datasource.

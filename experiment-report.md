@@ -1,6 +1,6 @@
 # Onboarding randomized experiment
 
-**Fictional client scenario.** A synthetic product team tests a shorter onboarding flow. No real engagement or participant data is represented.
+**Sample client scenario.** A synthetic product team tests a shorter onboarding flow. No real engagement or participant data is represented.
 
 1,080 synthetic participants, assigned equally within each of three regions. Intention-to-treat: every randomized participant remains in their assigned arm.
 

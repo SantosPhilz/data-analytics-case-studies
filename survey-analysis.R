@@ -66,11 +66,11 @@ for (i in seq_len(nrow(rates))) svg_lines <- c(svg_lines,
 writeLines(c(svg_lines,'<text x="75" y="291">95% design-based intervals</text></g></svg>'),file.path(out,"regional_rates.svg"))
 training <- coef_table[coef_table$term=="training",]
 writeLines(c("# Farm-practice adoption | Synthetic survey", "",
- "This is a fictional client brief and portfolio demonstration. No people, farms or organizations were surveyed.", "",
+ "This is a sample client brief and portfolio demonstration. No people, farms or organizations were surveyed.", "",
  sprintf("**Finding:** The design-weighted adoption estimate is %.1f%% (95%% interval %.1f–%.1f%%), compared with %.1f%% unweighted.",100*estimate,100*ci[1],100*ci[2],100*mean(d$adoption)),
  sprintf("The adjusted odds ratio for training is %.2f (95%% interval %.2f–%.2f), conditional on region and herd size. This is not a causal effect.",training$odds_ratio,training$lower,training$upper),
  "", "![Regional estimates with design-based intervals](regional_rates.svg)", "",
  "**Design:** Independent simple random sampling without replacement within each region; inverse inclusion weights, stratified variance estimation and finite-population corrections.",
  "**Limits:** Normal approximations, one simulated sample, no item or unit nonresponse, no clustering and no real-world generalization. The simulation includes an association by construction; observational analysis cannot establish a training effect.",
- "**Fictional decision:** Use these descriptive comparisons to develop questions for a real baseline survey, not to allocate funds or infer impact."),
+ "**Sample decision:** Use these descriptive comparisons to develop questions for a real baseline survey, not to allocate funds or infer impact."),
  file.path(out,"report.md"))
