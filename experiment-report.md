@@ -1,6 +1,6 @@
 # Onboarding randomized experiment
 
-**Sample client scenario.** A synthetic product team tests a shorter onboarding flow. No real engagement or participant data is represented.
+**Sample project.** The analysis tests whether a shorter onboarding flow improves activation without increasing requests for help. It uses synthetic participant data.
 
 1,080 synthetic participants, assigned equally within each of three regions. Intention-to-treat: every randomized participant remains in their assigned arm.
 
