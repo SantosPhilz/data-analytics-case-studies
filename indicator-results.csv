@@ -1,0 +1,9 @@
+period,region,indicator,value,unit,status
+2025-01,North,Library events,12,events,observed
+2025-01,North,Library visits,1325,visits,observed
+2025-01,South,Library events,6,events,observed
+2025-01,South,Library visits,810,visits,observed
+2025-02,North,Library events,0,events,observed
+2025-02,North,Library visits,1487,visits,observed
+2025-02,South,Library events,,events,missing
+2025-02,South,Library visits,902,visits,observed

@@ -1,6 +1,6 @@
 # Philip Ajayi | Data analytics case studies
 
-Three reproducible portfolio demonstrations written as fictional client briefs. Data and example results are synthetic. No client or employer records are included.
+Data analysis samples. Data and example results are synthetic. No client or employer records are included.
 
 | Project | Start here | Skills demonstrated |
 | --- | --- | --- |
@@ -21,3 +21,13 @@ Use the fulfillment case for a BI interview, the survey study for a research or 
 | Excel fulfillment dashboard | [Excel workbook](fulfillment-workbook.xlsx), [Workbook builder](build-fulfillment-workbook.py) | Excel formulas, structured tables, trend chart, and reconciliation against source data |
 
 [Download the marketing and spatial source, fixtures, and tests](marketing-and-spatial-source.zip). The spatial folder includes the editable QGIS project and its relative datasource.
+
+## Forecasting, experiments, and automation
+
+| Project | Start here | Skills demonstrated |
+| --- | --- | --- |
+| Weekly demand forecast | [Forecast report](forecast-report.md), [Holdout chart](holdout.svg), [Metrics CSV](forecast-metrics.csv) | R, seasonal baseline, count regression, rolling backtests, and holdout evaluation |
+| Onboarding experiment | [Experiment brief](experiment-report.md), [Effect chart](effects.svg) | Python, randomized design, intention-to-treat analysis, confidence intervals, and launch guardrails |
+| Monthly indicator refresh | [Audit report](indicator-refresh.md), [Result CSV](indicator-results.csv), [Sheets script](SheetsSample.gs) | Python ETL, JSON, schema validation, audit trails, and Google Apps Script |
+
+[Download runnable source, fixtures, and tests for these samples](forecast-experiment-etl-source.zip).
