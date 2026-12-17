@@ -2,6 +2,8 @@
 
 Data analysis samples. Data and example results are synthetic. No client or employer records are included.
 
+**[Decision briefs](decision-briefs.md)**: see how the operations, marketing, and monitoring analyses turn the reported figures into concrete next steps.
+
 | Project | Start here | Skills demonstrated |
 | --- | --- | --- |
 | Fulfillment performance | [Dashboard HTML](fulfillment-dashboard.html) (download and open in a browser), [KPI data](fulfillment-kpis.csv), [BI measures](bi-modeling-notes.md), [Python and SQL](fulfillment-pipeline.py) | Python, SQL, data QA, KPI design, reporting; Excel, Power Query, Tableau and Power BI implementation guidance |
