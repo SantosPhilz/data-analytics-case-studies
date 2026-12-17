@@ -11,3 +11,13 @@ Three reproducible portfolio demonstrations written as fictional client briefs. 
 **[Download the complete runnable source, fixtures, and tests](source-and-tests.zip).** Unzip it and follow the README in each project directory. The individual code previews above are excerpts from the complete project structure, not standalone downloads. The dashboard HTML itself is standalone.
 
 Use the fulfillment case for a BI interview, the survey study for a research or policy role, and the evaluation project to discuss systematic AI error analysis.
+
+## Additional case studies and workbook
+
+| Project | Start here | Skills demonstrated |
+| --- | --- | --- |
+| Marketing campaign performance | [Attribution report](marketing-report.md), [Metrics CSV](marketing-metrics.csv), [SQLite queries](marketing-metrics.sql) | Python, SQL, cohort analysis, CAC, ROAS, and the difference between attributed and incremental sales |
+| Spatial monitoring | [Map](monitoring-map.svg), [Comparison CSV](monitoring-comparison.csv) | QGIS, spatial joins, maps, accessible data tables, and distinguishing unreported values from zero |
+| Excel fulfillment dashboard | [Excel workbook](fulfillment-workbook.xlsx), [Workbook builder](build-fulfillment-workbook.py) | Excel formulas, structured tables, trend chart, and reconciliation against source data |
+
+[Download the marketing and spatial source, fixtures, and tests](marketing-and-spatial-source.zip). The spatial folder includes the editable QGIS project and its relative datasource.

@@ -1,0 +1,7 @@
+Region,Before complete,Before eligible,Before %,After complete,After eligible,After %,Change (pp),Status
+R01,12,100,12.00,20,100,20.00,8.00,Increase
+R02,15,100,15.00,13,100,13.00,-2.00,Decrease
+R03,0,85,0.00,0,85,0.00,0.00,No change
+R04,8,90,8.89,,,Not available,Not available,Missing
+R05,45,120,37.50,67,140,47.86,10.36,Increase
+R06,10,75,13.33,12,90,13.33,0.00,No change
