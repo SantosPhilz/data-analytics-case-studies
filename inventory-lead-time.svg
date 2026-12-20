@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-labelledby="title description">
+<title id="title">Replenishment response by supplier lead time</title>
+<desc id="description">2 days: median -1.99 pp across 10 seeds; 4 days: median +4.80 pp across 10 seeds; 7 days: median +19.28 pp across 10 seeds. Synthetic inventory experiment.</desc>
+<rect width="860" height="420" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#14283b">
+<text x="34" y="46" font-size="26" font-weight="700">Who benefits from adjusting for stockouts?</text>
+<text x="35" y="76" font-size="14">Retail inventory sample · 10 simulated runs on matched demand</text>
+<text x="165" y="111" font-size="13">Fill rate change vs. observed-sales rule (percentage points)</text>
+<path d="M165.00 132v190" stroke="#d9e3eb" stroke-width="1"/>
+<text x="165.00" y="350" font-size="13" text-anchor="middle">-5</text>
+<path d="M254.17 132v190" stroke="#475a6c" stroke-width="2"/>
+<text x="254.17" y="350" font-size="13" text-anchor="middle">0</text>
+<path d="M343.33 132v190" stroke="#d9e3eb" stroke-width="1"/>
+<text x="343.33" y="350" font-size="13" text-anchor="middle">+5</text>
+<path d="M432.50 132v190" stroke="#d9e3eb" stroke-width="1"/>
+<text x="432.50" y="350" font-size="13" text-anchor="middle">+10</text>
+<path d="M521.67 132v190" stroke="#d9e3eb" stroke-width="1"/>
+<text x="521.67" y="350" font-size="13" text-anchor="middle">+15</text>
+<path d="M610.83 132v190" stroke="#d9e3eb" stroke-width="1"/>
+<text x="610.83" y="350" font-size="13" text-anchor="middle">+20</text>
+<path d="M700.00 132v190" stroke="#d9e3eb" stroke-width="1"/>
+<text x="700.00" y="350" font-size="13" text-anchor="middle">+25</text>
+<text x="35" y="173" font-size="16" font-weight="700">2 days</text>
+<circle cx="246.86" cy="153" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="222.60" cy="166" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="216.36" cy="179" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="212.97" cy="161" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="215.65" cy="174" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="219.75" cy="156" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="197.10" cy="169" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="217.79" cy="182" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="237.94" cy="164" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="226.52" cy="177" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<path d="M218.77 145v46" stroke="#14283b" stroke-width="3"/>
+<text x="729" y="173" font-size="16" font-weight="700">-1.99 pp</text>
+<text x="35" y="237" font-size="16" font-weight="700">4 days</text>
+<circle cx="349.58" cy="217" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="334.24" cy="230" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="311.41" cy="243" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="367.23" cy="225" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="446.77" cy="238" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="312.12" cy="220" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="326.21" cy="233" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="399.69" cy="246" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="345.12" cy="228" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="327.10" cy="241" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<path d="M339.68 209v46" stroke="#14283b" stroke-width="3"/>
+<text x="729" y="237" font-size="16" font-weight="700">+4.80 pp</text>
+<text x="35" y="301" font-size="16" font-weight="700">7 days</text>
+<circle cx="617.97" cy="281" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="602.63" cy="294" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="574.45" cy="307" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="602.45" cy="289" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="587.47" cy="302" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="593.00" cy="284" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="593.36" cy="297" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="663.98" cy="310" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="609.58" cy="292" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<circle cx="591.57" cy="305" r="4.3" fill="#2470a0" fill-opacity="0.59"/>
+<path d="M597.90 273v46" stroke="#14283b" stroke-width="3"/>
+<text x="729" y="301" font-size="16" font-weight="700">+19.28 pp</text>
+<circle cx="41" cy="391" r="4.3" fill="#2470a0"/>
+<text x="54" y="396" font-size="13">One seed</text>
+<path d="M149 382v17" stroke="#14283b" stroke-width="3"/>
+<text x="161" y="396" font-size="13">Median</text>
+<text x="258" y="396" font-size="13">Sample results, not estimates of actual store performance.</text>
+</g></svg>
