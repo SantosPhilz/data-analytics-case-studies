@@ -28,6 +28,7 @@ Use the fulfillment case for a BI interview, the survey study for a research or 
 
 | Project | Start here | Skills demonstrated |
 | --- | --- | --- |
+| Retail inventory replenishment | [Decision brief](inventory-replenishment.md), [Lead-time chart](inventory-lead-time.svg), [Runnable source and tests](inventory-replenishment-source.zip) | Python, forward backtesting, censored sales, service-level and holding-cost trade-offs |
 | Weekly demand forecast | [Forecast report](forecast-report.md), [Holdout chart](holdout.svg), [Metrics CSV](forecast-metrics.csv) | R, seasonal baseline, count regression, rolling backtests, and holdout evaluation |
 | Onboarding experiment | [Experiment brief](experiment-report.md), [Effect chart](effects.svg) | Python, randomized design, intention-to-treat analysis, confidence intervals, and launch guardrails |
 | Monthly indicator refresh | [Audit report](indicator-refresh.md), [Result CSV](indicator-results.csv), [Sheets script](SheetsSample.gs) | Python ETL, JSON, schema validation, audit trails, and Google Apps Script |
