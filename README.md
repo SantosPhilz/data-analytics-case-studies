@@ -18,6 +18,7 @@ Use the fulfillment case for a BI interview, the survey study for a research or 
 
 | Project | Start here | Skills demonstrated |
 | --- | --- | --- |
+| Cohort retention and return to use | [Analysis report](cohort-retention.md), [Cohort heatmap](cohort-retention-grid.png), [Lifecycle chart](cohort-retention-lifecycle.png), [Downloadable SQL, Python and tests](cohort-retention-source.zip) | SQL window functions, lifecycle metrics, event deduplication, cohort maturity and decision support |
 | Marketing campaign performance | [Attribution report](marketing-report.md), [Metrics CSV](marketing-metrics.csv), [SQLite queries](marketing-metrics.sql) | Python, SQL, cohort analysis, CAC, ROAS, and the difference between attributed and incremental sales |
 | Spatial monitoring | [Open the interactive map](https://santosphilz.github.io/monitoring-explorer.html), [Static map](monitoring-map.svg), [Comparison CSV](monitoring-comparison.csv) | QGIS, spatial joins, maps, accessible data tables, and distinguishing unreported values from zero |
 | Excel fulfillment dashboard | [Excel workbook](fulfillment-workbook.xlsx), [Workbook builder](build-fulfillment-workbook.py) | Excel formulas, structured tables, trend chart, and reconciliation against source data |
