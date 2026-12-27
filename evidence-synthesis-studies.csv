@@ -1,0 +1,10 @@
+study_id,setting,n_control,mean_control,sd_control,n_treatment,mean_treatment,sd_treatment
+S01,Low-input,44,3.8,0.65,46,4.27,0.72
+S02,Low-input,65,4.4,0.87,67,4.83,0.91
+S03,Low-input,32,3.7,0.71,34,4.56,0.88
+S04,Low-input,51,4.1,0.81,50,4.31,0.83
+S05,High-input,61,6.1,0.92,60,6.15,0.97
+S06,High-input,41,5.6,0.8,42,5.38,0.81
+S07,High-input,54,6.5,1.05,56,6.93,1.16
+S08,High-input,29,5.8,0.96,31,5.57,0.94
+S09,Low-input,38,3.9,0.62,39,4.24,0.7
