@@ -1,0 +1,21 @@
+const fs=require('node:fs');const assert=require('node:assert/strict');const html=fs.readFileSync(__dirname+'/matched-market-lift.html','utf8');
+const elements=Object.fromEntries(['input','margin','marginValue','output','download'].map(id=>[id,{value:id==='margin'?'40':'',listeners:{},addEventListener(k,f){this.listeners[k]=f}}]));
+const src=html.match(/<script>([\s\S]+)<\/script>/)[1];
+const {analyze,rows}=Function('document',src+'; return {analyze,rows}')( {getElementById:id=>elements[id]} );
+const checks=[];function test(name,fn){fn();checks.push(name)}
+test('exact metrics',()=>{let x=analyze(rows);assert.equal(x.incremental,37900);assert.equal(x.net,-2640);assert.equal(x.p,.015625);assert.equal(x.placeboP,.625)});
+test('order invariance',()=>assert.equal(analyze([...rows].reverse()).incremental,37900));
+test('zero effect null',()=>assert.equal(analyze(rows.map(x=>({...x,post:x.pre1}))).p,1));
+test('break-even margin',()=>assert.ok(Math.abs(analyze(rows,17800/37900).net)<1e-8));
+test('zero spend',()=>assert.equal(analyze(rows.map(x=>({...x,spend:0}))).iroas,null));
+test('invalid margin',()=>assert.throws(()=>analyze(rows,-.1)));
+test('incomplete pair',()=>assert.throws(()=>analyze(rows.slice(1))));
+test('duplicate pair arm',()=>assert.throws(()=>analyze([...rows,rows[0]])));
+test('invalid revenue',()=>assert.throws(()=>analyze([{...rows[0],post:-1},...rows.slice(1)])));
+test('invalid holdout spend',()=>assert.throws(()=>analyze([rows[0],{...rows[1],spend:100},...rows.slice(2)])));
+test('manual two-pair permutation',()=>assert.equal(analyze([{pair:'A',arm:'campaign',pre0:10,pre1:10,post:12,spend:1},{pair:'A',arm:'holdout',pre0:10,pre1:10,post:10,spend:0},{pair:'B',arm:'campaign',pre0:10,pre1:10,post:13,spend:1},{pair:'B',arm:'holdout',pre0:10,pre1:10,post:10,spend:0}]).p,.5));
+test('leave-one-out reconciles',()=>assert.ok(analyze(rows).leaveOneOut.every(v=>Math.abs(v.net-analyze(rows.filter(r=>r.pair!==v.id)).net)<1e-8)));
+test('actual entry point render',()=>{assert.match(elements.output.innerHTML,/37,900/);assert.match(elements.output.innerHTML,/2,640/);assert.equal((elements.output.innerHTML.match(/<rect /g)||[]).length,8)});
+test('slider updates decision and value',()=>{elements.margin.value='60';elements.margin.listeners.input();assert.match(elements.output.innerHTML,/Positive sample contribution/);assert.equal(elements.marginValue.textContent,'60%')});
+test('CSV source contains all sixteen markets',()=>assert.equal(elements.input.textContent.trim().split('\n').length,17));
+console.log(checks.length+' checks passed:\n'+checks.map(x=>' - '+x).join('\n'));
