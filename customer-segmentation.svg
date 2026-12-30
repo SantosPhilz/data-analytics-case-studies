@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="275" viewBox="0 0 1000 275" role="img" aria-labelledby="title description">
+<title id="title">Customer share, net sales share and 90-day repeat purchase</title>
+<desc id="description">Synthetic sample. Bars represent proportions, thin range lines show Wilson confidence intervals for repeat purchase.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial,sans-serif" fill="#192c40">
+<text x="34" y="34" font-size="24" font-weight="bold">Customer segmentation | RFM and repeat purchase</text>
+<text x="34" y="58" font-size="14">Sample transactions · 365-day historic window · 90-day follow-up</text>
+<text x="156" y="91" font-size="16" font-weight="bold">Customer share</text>
+<text x="156" y="112" font-size="12">0%</text><text x="364" y="112" font-size="12" text-anchor="end">100%</text>
+<text x="434" y="91" font-size="16" font-weight="bold">Net sales share</text>
+<text x="434" y="112" font-size="12">0%</text><text x="642" y="112" font-size="12" text-anchor="end">100%</text>
+<text x="712" y="91" font-size="16" font-weight="bold">Repeat purchase</text>
+<text x="712" y="112" font-size="12">0%</text><text x="920" y="112" font-size="12" text-anchor="end">100%</text>
+<text x="34" y="145" font-size="18" font-weight="bold">S1</text><text x="34" y="163" font-size="13">n=585</text>
+<rect x="156" y="128" width="208" height="16" rx="3" fill="#edf1f3"/>
+<rect x="156" y="128" width="111.53" height="16" rx="3" fill="#5b7d99"/>
+<text x="156" y="169" font-size="14">53.6%</text>
+<rect x="434" y="128" width="208" height="16" rx="3" fill="#edf1f3"/>
+<rect x="434" y="128" width="34.31" height="16" rx="3" fill="#145e75"/>
+<text x="434" y="169" font-size="14">16.5%</text>
+<rect x="712" y="128" width="208" height="16" rx="3" fill="#edf1f3"/>
+<rect x="712" y="128" width="85.69" height="16" rx="3" fill="#94623b"/>
+<path d="M 789.54 149 H 806.08" stroke="#192c40" stroke-width="2"/><path d="M 789.54 145 V 153 M 806.08 145 V 153" stroke="#192c40" stroke-width="2"/>
+<text x="712" y="169" font-size="14">41.2% (37.3%–45.2%)</text>
+<text x="34" y="210" font-size="18" font-weight="bold">S2</text><text x="34" y="228" font-size="13">n=506</text>
+<rect x="156" y="193" width="208" height="16" rx="3" fill="#edf1f3"/>
+<rect x="156" y="193" width="96.47" height="16" rx="3" fill="#5b7d99"/>
+<text x="156" y="234" font-size="14">46.4%</text>
+<rect x="434" y="193" width="208" height="16" rx="3" fill="#edf1f3"/>
+<rect x="434" y="193" width="173.69" height="16" rx="3" fill="#145e75"/>
+<text x="434" y="234" font-size="14">83.5%</text>
+<rect x="712" y="193" width="208" height="16" rx="3" fill="#edf1f3"/>
+<rect x="712" y="193" width="159.91" height="16" rx="3" fill="#94623b"/>
+<path d="M 863.86 214 H 879.11" stroke="#192c40" stroke-width="2"/><path d="M 863.86 210 V 218 M 879.11 210 V 218" stroke="#192c40" stroke-width="2"/>
+<text x="712" y="234" font-size="14">76.9% (73.0%–80.3%)</text>
+</g></svg>
