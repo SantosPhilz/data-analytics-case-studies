@@ -20,6 +20,7 @@ Use the fulfillment case for a BI interview, the survey study for a research or 
 
 | Project | Start here | Skills demonstrated |
 | --- | --- | --- |
+| Customer segmentation and behavioural analytics | [Decision brief](customer-segmentation.md), [Segment chart](customer-segmentation.svg), [Runnable Python](customer-segmentation.py), [Automated tests](test_customer_segmentation.py) | RFM, point-in-time features, k-means selection, resampling stability, refund reconciliation and future repeat-purchase evaluation |
 | Cohort retention and return to use | [Analysis report](cohort-retention.md), [Cohort heatmap](cohort-retention-grid.png), [Lifecycle chart](cohort-retention-lifecycle.png), [Downloadable SQL, Python and tests](cohort-retention-source.zip) | SQL window functions, lifecycle metrics, event deduplication, cohort maturity and decision support |
 | Matched-market campaign lift | [Decision brief](matched-market-lift.md), [Interactive dashboard](matched-market-lift.html) (download and open), [Contribution chart](matched-market-contribution.svg), [Tests](matched-market-test.js) | Randomized paired markets, incremental revenue, exact randomization inference, incremental ROAS and contribution sensitivity |
 | Marketing campaign performance | [Attribution report](marketing-report.md), [Metrics CSV](marketing-metrics.csv), [SQLite queries](marketing-metrics.sql) | Python, SQL, cohort analysis, CAC, ROAS, and the difference between attributed and incremental sales |
