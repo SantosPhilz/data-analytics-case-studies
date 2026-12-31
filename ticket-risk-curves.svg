@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="570" viewBox="0 0 1010 570" role="img" aria-labelledby="title desc">
+<title id="title">Service ticket resolution and withdrawal probabilities</title>
+<desc id="desc">Synthetic priority and standard ticket cohorts; competing-risk outcome curves and naive Kaplan–Meier resolution estimates over thirty days.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#263544" font-size="12">
+<text x="60" y="37" font-size="24" font-weight="700">Resolution with competing outcomes</text>
+<text x="60" y="61" font-size="14">Synthetic service-desk sample | 1,400 tickets | days since opening | common cutoff 31 Dec 2025</text>
+<text x="80" y="103" font-size="16" font-weight="700">A. Estimated outcome probabilities (AJ)</text>
+<text x="552" y="103" font-size="16" font-weight="700">B. Why withdrawal is not censoring</text>
+<line x1="80" y1="440.0" x2="476" y2="440.0" stroke="#DFE5EC"/>
+<text x="71" y="444.0" text-anchor="end">0%</text>
+<line x1="80" y1="378.0" x2="476" y2="378.0" stroke="#DFE5EC"/>
+<text x="71" y="382.0" text-anchor="end">20%</text>
+<line x1="80" y1="316.0" x2="476" y2="316.0" stroke="#DFE5EC"/>
+<text x="71" y="320.0" text-anchor="end">40%</text>
+<line x1="80" y1="254.0" x2="476" y2="254.0" stroke="#DFE5EC"/>
+<text x="71" y="258.0" text-anchor="end">60%</text>
+<line x1="80" y1="192.0" x2="476" y2="192.0" stroke="#DFE5EC"/>
+<text x="71" y="196.0" text-anchor="end">80%</text>
+<line x1="80" y1="130.0" x2="476" y2="130.0" stroke="#DFE5EC"/>
+<text x="71" y="134.0" text-anchor="end">100%</text>
+<text x="80.0" y="460" text-anchor="middle">0</text>
+<text x="172.4" y="460" text-anchor="middle">7</text>
+<text x="264.8" y="460" text-anchor="middle">14</text>
+<text x="357.2" y="460" text-anchor="middle">21</text>
+<text x="476.0" y="460" text-anchor="middle">30</text>
+<line x1="264.8" y1="130" x2="264.8" y2="440" stroke="#77848F" stroke-dasharray="3 4"/>
+<text x="278.0" y="480" text-anchor="middle">Days since opening</text>
+<line x1="552" y1="440.0" x2="948" y2="440.0" stroke="#DFE5EC"/>
+<text x="543" y="444.0" text-anchor="end">0%</text>
+<line x1="552" y1="378.0" x2="948" y2="378.0" stroke="#DFE5EC"/>
+<text x="543" y="382.0" text-anchor="end">20%</text>
+<line x1="552" y1="316.0" x2="948" y2="316.0" stroke="#DFE5EC"/>
+<text x="543" y="320.0" text-anchor="end">40%</text>
+<line x1="552" y1="254.0" x2="948" y2="254.0" stroke="#DFE5EC"/>
+<text x="543" y="258.0" text-anchor="end">60%</text>
+<line x1="552" y1="192.0" x2="948" y2="192.0" stroke="#DFE5EC"/>
+<text x="543" y="196.0" text-anchor="end">80%</text>
+<line x1="552" y1="130.0" x2="948" y2="130.0" stroke="#DFE5EC"/>
+<text x="543" y="134.0" text-anchor="end">100%</text>
+<text x="552.0" y="460" text-anchor="middle">0</text>
+<text x="644.4" y="460" text-anchor="middle">7</text>
+<text x="736.8" y="460" text-anchor="middle">14</text>
+<text x="829.2" y="460" text-anchor="middle">21</text>
+<text x="948.0" y="460" text-anchor="middle">30</text>
+<line x1="736.8" y1="130" x2="736.8" y2="440" stroke="#77848F" stroke-dasharray="3 4"/>
+<text x="750.0" y="480" text-anchor="middle">Days since opening</text>
+<path d="M 80.00 440.00 V 440.00 H 93.20 V 421.18 H 106.40 V 408.89 H 119.60 V 392.88 H 132.80 V 378.95 H 146.00 V 366.86 H 159.20 V 354.53 H 172.40 V 344.47 H 185.60 V 334.83 H 198.80 V 329.89 H 212.00 V 321.43 H 225.20 V 314.38 H 238.40 V 305.20 H 251.60 V 300.07 H 264.80 V 295.40 H 278.00 V 290.68 H 291.20 V 288.55 H 304.40 V 285.34 H 317.60 V 282.07 H 330.80 V 276.53 H 344.00 V 273.17 H 357.20 V 270.31 H 370.40 V 267.93 H 383.60 V 266.72 H 396.80 V 264.26 H 410.00 V 262.36 H 423.20 V 260.42 H 436.40 V 257.83 H 449.60 V 255.88 H 462.80 V 255.24 H 476.00 V 254.59" fill="none" stroke="#177E89" stroke-width="2.8"/>
+<path d="M 80.00 440.00 V 440.00 H 93.20 V 429.70 H 106.40 V 419.23 H 119.60 V 410.07 H 132.80 V 403.58 H 146.00 V 397.07 H 159.20 V 391.38 H 172.40 V 386.10 H 185.60 V 379.83 H 198.80 V 373.42 H 212.00 V 370.43 H 225.20 V 369.42 H 238.40 V 367.89 H 251.60 V 363.79 H 264.80 V 361.72 H 278.00 V 359.62 H 291.20 V 353.77 H 304.40 V 352.70 H 317.60 V 349.98 H 330.80 V 348.31 H 344.00 V 346.63 H 357.20 V 343.77 H 370.40 V 343.77 H 383.60 V 342.56 H 396.80 V 341.95 H 410.00 V 341.95 H 423.20 V 341.30 H 436.40 V 340.01 H 449.60 V 338.71 H 462.80 V 338.07 H 476.00 V 336.12" fill="none" stroke="#177E89" stroke-width="2.8" stroke-dasharray="5 5"/>
+<path d="M 552.00 440.00 V 440.00 H 565.20 V 421.18 H 578.40 V 408.89 H 591.60 V 392.88 H 604.80 V 378.95 H 618.00 V 366.86 H 631.20 V 354.53 H 644.40 V 344.47 H 657.60 V 334.83 H 670.80 V 329.89 H 684.00 V 321.43 H 697.20 V 314.38 H 710.40 V 305.20 H 723.60 V 300.07 H 736.80 V 295.40 H 750.00 V 290.68 H 763.20 V 288.55 H 776.40 V 285.34 H 789.60 V 282.07 H 802.80 V 276.53 H 816.00 V 273.17 H 829.20 V 270.31 H 842.40 V 267.93 H 855.60 V 266.72 H 868.80 V 264.26 H 882.00 V 262.36 H 895.20 V 260.42 H 908.40 V 257.83 H 921.60 V 255.88 H 934.80 V 255.24 H 948.00 V 254.59" fill="none" stroke="#177E89" stroke-width="2.8"/>
+<path d="M 552.00 440.00 V 440.00 H 565.20 V 421.18 H 578.40 V 408.44 H 591.60 V 391.16 H 604.80 V 375.56 H 618.00 V 361.59 H 631.20 V 346.86 H 644.40 V 334.45 H 657.60 V 322.18 H 670.80 V 315.62 H 684.00 V 303.84 H 697.20 V 293.79 H 710.40 V 280.56 H 723.60 V 273.07 H 736.80 V 265.96 H 750.00 V 258.59 H 763.20 V 255.18 H 776.40 V 249.62 H 789.60 V 243.88 H 802.80 V 233.71 H 816.00 V 227.36 H 829.20 V 221.76 H 842.40 V 216.80 H 855.60 V 214.29 H 868.80 V 209.02 H 882.00 V 204.86 H 895.20 V 200.62 H 908.40 V 194.86 H 921.60 V 190.33 H 934.80 V 188.75 H 948.00 V 187.11" fill="none" stroke="#177E89" stroke-width="2.8" stroke-dasharray="5 5"/>
+<line x1="264.80" x2="264.80" y1="307.83" y2="283.43" stroke="#177E89" stroke-width="5" opacity=".55"/>
+<circle cx="264.80" cy="295.40" r="4" fill="#177E89"/>
+<line x1="736.80" x2="736.80" y1="307.83" y2="283.43" stroke="#177E89" stroke-width="5" opacity=".55"/>
+<circle cx="736.80" cy="295.40" r="4" fill="#177E89"/>
+<path d="M 80.00 440.00 V 440.00 H 93.20 V 408.24 H 106.40 V 380.68 H 119.60 V 356.84 H 132.80 V 332.16 H 146.00 V 318.37 H 159.20 V 299.40 H 172.40 V 285.49 H 185.60 V 278.45 H 198.80 V 271.38 H 212.00 V 260.98 H 225.20 V 254.14 H 238.40 V 244.08 H 251.60 V 238.79 H 264.80 V 232.83 H 278.00 V 228.49 H 291.20 V 225.13 H 304.40 V 218.81 H 317.60 V 213.64 H 330.80 V 210.72 H 344.00 V 208.96 H 357.20 V 205.45 H 370.40 V 201.24 H 383.60 V 200.04 H 396.80 V 198.84 H 410.00 V 198.20 H 423.20 V 195.66 H 436.40 V 195.03 H 449.60 V 194.39 H 462.80 V 194.39 H 476.00 V 193.76" fill="none" stroke="#6A4C93" stroke-width="2.8"/>
+<path d="M 80.00 440.00 V 440.00 H 93.20 V 436.87 H 106.40 V 430.09 H 119.60 V 426.88 H 132.80 V 420.83 H 146.00 V 416.08 H 159.20 V 412.18 H 172.40 V 409.20 H 185.60 V 406.19 H 198.80 V 403.16 H 212.00 V 401.60 H 225.20 V 399.49 H 238.40 V 398.43 H 251.60 V 397.90 H 264.80 V 394.65 H 278.00 V 391.94 H 291.20 V 390.82 H 304.40 V 389.10 H 317.60 V 388.52 H 330.80 V 387.94 H 344.00 V 386.18 H 357.20 V 385.60 H 370.40 V 385.60 H 383.60 V 383.19 H 396.80 V 382.59 H 410.00 V 382.59 H 423.20 V 382.59 H 436.40 V 382.59 H 449.60 V 382.59 H 462.80 V 382.59 H 476.00 V 382.59" fill="none" stroke="#6A4C93" stroke-width="2.8" stroke-dasharray="5 5"/>
+<path d="M 552.00 440.00 V 440.00 H 565.20 V 408.24 H 578.40 V 380.68 H 591.60 V 356.84 H 604.80 V 332.16 H 618.00 V 318.37 H 631.20 V 299.40 H 644.40 V 285.49 H 657.60 V 278.45 H 670.80 V 271.38 H 684.00 V 260.98 H 697.20 V 254.14 H 710.40 V 244.08 H 723.60 V 238.79 H 736.80 V 232.83 H 750.00 V 228.49 H 763.20 V 225.13 H 776.40 V 218.81 H 789.60 V 213.64 H 802.80 V 210.72 H 816.00 V 208.96 H 829.20 V 205.45 H 842.40 V 201.24 H 855.60 V 200.04 H 868.80 V 198.84 H 882.00 V 198.20 H 895.20 V 195.66 H 908.40 V 195.03 H 921.60 V 194.39 H 934.80 V 194.39 H 948.00 V 193.76" fill="none" stroke="#6A4C93" stroke-width="2.8"/>
+<path d="M 552.00 440.00 V 440.00 H 565.20 V 408.24 H 578.40 V 380.37 H 591.60 V 355.57 H 604.80 V 329.52 H 618.00 V 314.50 H 631.20 V 293.21 H 644.40 V 277.17 H 657.60 V 268.87 H 670.80 V 260.30 H 684.00 V 247.34 H 697.20 V 238.67 H 710.40 V 225.60 H 723.60 V 218.62 H 736.80 V 210.70 H 750.00 V 204.61 H 763.20 V 199.63 H 776.40 V 190.06 H 789.60 V 181.87 H 802.80 V 177.15 H 816.00 V 174.27 H 829.20 V 168.09 H 842.40 V 160.47 H 855.60 V 158.30 H 868.80 V 155.72 H 882.00 V 154.29 H 895.20 V 148.58 H 908.40 V 147.15 H 921.60 V 145.72 H 934.80 V 145.72 H 948.00 V 144.29" fill="none" stroke="#6A4C93" stroke-width="2.8" stroke-dasharray="5 5"/>
+<line x1="264.80" x2="264.80" y1="244.06" y2="221.01" stroke="#6A4C93" stroke-width="5" opacity=".55"/>
+<circle cx="264.80" cy="232.83" r="4" fill="#6A4C93"/>
+<line x1="736.80" x2="736.80" y1="244.06" y2="221.01" stroke="#6A4C93" stroke-width="5" opacity=".55"/>
+<circle cx="736.80" cy="232.83" r="4" fill="#6A4C93"/>
+<line x1="80" y1="506" x2="109" y2="506" stroke="#177E89" stroke-width="3"/><text x="116" y="510">Standard</text>
+<line x1="220" y1="506" x2="249" y2="506" stroke="#6A4C93" stroke-width="3"/><text x="256" y="510">Priority</text>
+<line x1="359" y1="506" x2="388" y2="506" stroke="#263544" stroke-width="3"/><text x="395" y="510">AJ resolved</text>
+<line x1="515" y1="506" x2="544" y2="506" stroke="#263544" stroke-width="3" stroke-dasharray="5 5"/><text x="551" y="510">A: AJ withdrawn / B: naive 1−KM</text>
+<text x="80" y="543" font-size="12">Day 14 points: ticket-level bootstrap 95% intervals. AJ = Aalen–Johansen. Dashed vertical line = SLA horizon.</text>
+</g></svg>
