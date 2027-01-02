@@ -1,0 +1,7 @@
+reason,return_id,line_id
+conflicting_return_line,QA-1,L02032
+refund_amount_mismatch,QA-3,L02269
+request_outside_30_day_window,QA-4,L00721
+invalid_restock_or_processing,QA-5,L01271
+orphan_or_unshipped_return,QA-ORPHAN,L99999
+return_units_exceed_shipment,,L00861

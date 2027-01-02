@@ -1,0 +1,44 @@
+{
+  "quality": {
+    "accepted_return_ids": 575,
+    "accepted_sale_lines": 2595,
+    "conflicting_return_ids": 1,
+    "conflicting_return_line": 1,
+    "future_return_rows": 25,
+    "invalid_restock_or_processing": 1,
+    "observed_sale_lines": 2600,
+    "orphan_or_unshipped_return": 1,
+    "quarantined_sale_lines": 5,
+    "quarantined_shipment_value": 39040,
+    "raw_return_rows": 630,
+    "refund_amount_mismatch": 1,
+    "request_outside_30_day_window": 1,
+    "return_retries": 23,
+    "return_units_exceed_shipment": 1
+  },
+  "mature_totals": {
+    "lines": 2232,
+    "units": 2783,
+    "gross": 19434890,
+    "cogs": 9470134,
+    "outbound": 814850,
+    "returned": 522,
+    "reversal": 3994140,
+    "recovered_cost": 1703208,
+    "processing": 393500,
+    "refunded": 3994140,
+    "pending_refund": 0,
+    "open_units": 0,
+    "restocked": 461,
+    "net": 15440750,
+    "pre_contribution": 9149906,
+    "contribution": 6465474,
+    "reasons": {
+      "Fit / sizing": 295,
+      "Changed mind": 78,
+      "Quality issue": 56,
+      "Not as described": 68,
+      "Other": 25
+    }
+  }
+}
