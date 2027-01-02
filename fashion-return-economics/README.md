@@ -2,7 +2,7 @@
 
 **Business intelligence · data engineering · commercial analytics**
 
-[Open the standalone dashboard](fashion-returns-dashboard.html) (download and open in a browser) · [Contribution bridge](outputs/contribution-bridge.svg) · [Cohort results CSV](outputs/cohort-summary.csv) · [Validation record](outputs/validation.json)
+[Open the live dashboard](https://santosphilz.github.io/fashion-returns-dashboard.html) · [Offline dashboard HTML](fashion-returns-dashboard.html) · [Contribution bridge](outputs/contribution-bridge.svg) · [Cohort results CSV](outputs/cohort-summary.csv) · [Validation record](outputs/validation.json)
 
 This is a reproducible **synthetic retail sample**, not work for a retailer or a claim about a real business. It represents a retailer selling dresses, footwear, outerwear, tops and accessories through three channels. All figures below are outputs from the included simulated shipment and return records.
 
